@@ -11,3 +11,5 @@ wget "https://services2.arcgis.com/1gVyYKfYgW5Nxb1V/ArcGIS/rest/services/MesaCou
 ````
 
 Note that `f=pjson` means we want a format of pretty-printed json. We could just as well use `json` as the format.
+
+See also: [ESRI ArcGIS Query documention](http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Query_Feature_Service_Layer/02r3000000r1000000/)
