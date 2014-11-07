@@ -4,6 +4,6 @@ https://devcenter.heroku.com/articles/scheduler#scheduling-jobs
 
 The command to refresh the legistar table is `rake legistar_all:refresh`
 
-
+![https://raw.githubusercontent.com/codeforamerica/MuniciPal/master/herokuschedule.gif](https://raw.githubusercontent.com/codeforamerica/MuniciPal/master/herokuschedule.gif)
 
 
