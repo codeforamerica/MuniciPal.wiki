@@ -1,3 +1,9 @@
-Add a `rake legistar_all:refresh` task in the jobs, in heroku, following the instructions here:
+Jobs can be scheduled on Heroku through the in-browser My Apps dashboard, as described here:
 
 https://devcenter.heroku.com/articles/scheduler#scheduling-jobs
+
+The command to refresh the legistar table is `rake legistar_all:refresh`
+
+
+
+
