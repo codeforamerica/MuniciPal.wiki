@@ -12,7 +12,7 @@ After clicking the `QUERY (GET)` button at the bottom of the page we're given th
 
 ````
 wget "
-https://services2.arcgis.com/1gVyYKfYgW5Nxb1V/ArcGIS/rest/services/MesaCouncilDistricts/FeatureServer/0/query?where=DISTRICT+IS+NOT+NULLoutSR=4326&f=pjson"
+https://services2.arcgis.com/1gVyYKfYgW5Nxb1V/ArcGIS/rest/services/MesaCouncilDistricts/FeatureServer/0/query?where=DISTRICT+IS+NOT+NULL&outSR=4326&f=pjson"
 ````
 
 Note also that `f=pjson` means we want a format of pretty-printed json. We could just as well use `json` as the format.
