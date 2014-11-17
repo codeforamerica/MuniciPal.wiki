@@ -15,6 +15,8 @@ wget "
 https://services2.arcgis.com/1gVyYKfYgW5Nxb1V/ArcGIS/rest/services/MesaCouncilDistricts/FeatureServer/0/query?where=DISTRICT+IS+NOT+NULL&outSR=4326&f=pjson"
 ````
 
+You'll notice a similar address in [config.js](https://github.com/codeforamerica/MuniciPal/blob/master/app/assets/javascripts/config.js).
+
 Note also that `f=pjson` means we want a format of pretty-printed json. We could just as well use `json` as the format.
 
 
