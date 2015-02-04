@@ -1,4 +1,4 @@
-Welcome to the MuniciPal wiki! Improvements always welcome.
+Welcome to the MuniciPal wiki! Improvements & additions always welcome.
 
 General Info:
 * Presentation Slides: [Open Data for Community Engagement](http://bit.ly/odatacommunityengagement)
