@@ -7,6 +7,7 @@ General Info:
 User Info:
 * [[Deployment / Forking guide| Potential-Customization---Deployment-Strategy]]
 * [[Scheduling Legistar Agenda Item Updates on Heroku|Scheduling-Legistar-Updates-on-Heroku]]
+* [[Setting up Legistar error notifications|Setting-up-Notifications-on-Legistar-API-Failures]]
 
 Developer Documentation:
 * [[Getting Legistar Data|Getting-Legistar-Data]]
