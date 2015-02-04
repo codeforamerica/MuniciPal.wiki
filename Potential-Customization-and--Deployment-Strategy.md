@@ -19,3 +19,4 @@ Then every time you want to sync with upstream changes:
 1. Get a local copy of new upstream changes: `git checkout upstream-master && git pull`
 2. Merge those new changes to your master branch: `git checkout master && git merge upstream-master`
 3. Reapply your customizations on top of the latest code from upstream-master: `git checkout yourcity-customized && git rebase master`
+4. Redeploy to heroku (e.g. `git push -f heroku yourcity-customized:master`)
